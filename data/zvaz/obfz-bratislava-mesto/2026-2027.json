@@ -2,7 +2,7 @@
   "zvaz": "obfz-bratislava-mesto",
   "sezona": "2026/2027",
   "sportSector": "futbal",
-  "generatedAt": "2026-12-02T04:13:19+02:00",
+  "generatedAt": "2026-12-09T04:12:43+02:00",
   "methodologyFlags": {
     "zapasy": "closed:true BEZ administratívnych kontumácií/odstúpení bez zápisu (reálne odohrané); uzatvorene = pôvodná báza všetkých closed:true",
     "divaciPokrytie": 0.999,
@@ -13,14 +13,14 @@
     "administrativnePoznamka": "administratívne ukončené = kontumácia/odstúpené družstvo bez reálneho odohratia (žiadne udalosti v protokole a žiadna návštevnosť). kpi.zapasy = kpi.uzatvorene − kpi.administrativne. Viď docs/metodika.md."
   },
   "kpi": {
-    "sutaze": 7,
-    "skupiny": 10,
-    "zapasy": 770,
-    "uzatvorene": 819,
+    "sutaze": 8,
+    "skupiny": 11,
+    "zapasy": 776,
+    "uzatvorene": 825,
     "administrativne": 49,
-    "druzstva": 108,
-    "goly": 4732,
-    "divaci": 31652,
+    "druzstva": 115,
+    "goly": 4794,
+    "divaci": 31842,
     "zlteKarty": 825,
     "cerveneKarty": 47,
     "kontumovane": 6,
@@ -116,6 +116,23 @@
       "kontumovaneAdmin": 0,
       "odstupene": 0,
       "odstupeneAdmin": 0
+    },
+    "U11": {
+      "zapasy": 6,
+      "uzatvorene": 6,
+      "administrativne": 0,
+      "druzstva": 7,
+      "goly": 62,
+      "zlte": 0,
+      "cervene": 0,
+      "divaci": 190,
+      "divaciPokrytych": 6,
+      "sutaze": 1,
+      "skupiny": 1,
+      "kontumovane": 0,
+      "kontumovaneAdmin": 0,
+      "odstupene": 0,
+      "odstupeneAdmin": 0
     }
   },
   "urovne": {
@@ -148,6 +165,12 @@
       "sutaze": 1,
       "skupiny": 1,
       "zapasy": 35
+    },
+    "L10P": {
+      "nazov": "10. liga a nižšie",
+      "sutaze": 1,
+      "skupiny": 1,
+      "zapasy": 6
     }
   },
   "sutazeUroven": [
@@ -206,15 +229,23 @@
       "sutaze": 1,
       "skupiny": 1,
       "zapasy": 35
+    },
+    {
+      "uroven": "L10P",
+      "kat": "U11",
+      "pohlavie": "M",
+      "sutaze": 1,
+      "skupiny": 1,
+      "zapasy": 6
     }
   ],
   "pohlavie": {
     "M": {
-      "sutaze": 7,
-      "zapasy": 770,
-      "druzstva": 108,
-      "goly": 4732,
-      "divaci": 31652,
+      "sutaze": 8,
+      "zapasy": 776,
+      "druzstva": 115,
+      "goly": 4794,
+      "divaci": 31842,
       "zlteKarty": 825,
       "cerveneKarty": 47,
       "kategorie": {
@@ -272,55 +303,72 @@
           "cervene": 2,
           "divaci": 1915,
           "divaciPokrytych": 56
+        },
+        "U11": {
+          "sutaze": 1,
+          "skupiny": 1,
+          "zapasy": 6,
+          "druzstva": 7,
+          "goly": 62,
+          "zlte": 0,
+          "cervene": 0,
+          "divaci": 190,
+          "divaciPokrytych": 6
         }
       }
     }
   },
   "osoby": {
     "hraci": {
-      "unikatni": 2798,
+      "unikatni": 2893,
       "poKategorii": {
         "ADULTS": 608,
         "U15": 908,
         "U14": 209,
         "U13": 1084,
-        "U12": 195
+        "U12": 195,
+        "U11": 103
       },
       "poSkupinach": {
         "Dospelí": 608,
-        "Žiaci": 2190
+        "Žiaci": 2190,
+        "Prípravky": 103
       },
-      "mladez": 2190
+      "mladez": 2285
     },
     "treneri": {
-      "unikatni": 115,
+      "unikatni": 123,
       "poKategorii": {
         "ADULTS": 21,
         "U15": 44,
         "U14": 8,
         "U13": 54,
-        "U12": 9
+        "U12": 9,
+        "U11": 8
       },
       "poSkupinach": {
         "Dospelí": 21,
-        "Žiaci": 99
+        "Žiaci": 99,
+        "Prípravky": 8
       },
-      "mladez": 99
+      "mladez": 107
     },
     "realizacnyTim": {
-      "unikatni": 210,
+      "unikatni": 214,
       "poKategorii": {
         "ADULTS": 70,
         "U15": 84,
         "U14": 18,
         "U13": 84,
-        "U12": 14
+        "U12": 14,
+        "U11": 4
       },
       "poSkupinach": {
         "Dospelí": 70,
-        "Žiaci": 154
+        "Žiaci": 154,
+        "Prípravky": 4
       },
-      "mladez": 154
+      "mladez": 158
     },
     "rozhodcovia": {
       "unikatni": 106,
@@ -329,11 +377,13 @@
         "U15": 88,
         "U14": 59,
         "U13": 77,
-        "U12": 34
+        "U12": 34,
+        "U11": 1
       },
       "poSkupinach": {
         "Dospelí": 53,
-        "Žiaci": 101
+        "Žiaci": 101,
+        "Prípravky": 1
       },
       "mladez": 101
     },
@@ -373,8 +423,9 @@
     "kategorie": {
       "U13": 37,
       "U15": 33,
-      "ADULTS": 22,
       "U12": 8,
+      "ADULTS": 22,
+      "U11": 7,
       "U14": 8
     },
     "pohlavie": {
@@ -385,6 +436,7 @@
       "L4": 19,
       "L2": 13,
       "L6": 14,
+      "L10P": 7,
       "L7": 9
     },
     "domaci": 15,
