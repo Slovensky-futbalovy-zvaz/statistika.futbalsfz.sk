@@ -2,7 +2,7 @@
   "zvaz": "mfz-kosice",
   "sezona": "2026/2027",
   "sportSector": "futbal",
-  "generatedAt": "2026-12-09T04:16:15+02:00",
+  "generatedAt": "2026-12-16T04:16:02+02:00",
   "methodologyFlags": {
     "zapasy": "closed:true BEZ administratívnych kontumácií/odstúpení bez zápisu (reálne odohrané); uzatvorene = pôvodná báza všetkých closed:true",
     "divaciPokrytie": 1.0,
@@ -13,14 +13,14 @@
     "administrativnePoznamka": "administratívne ukončené = kontumácia/odstúpené družstvo bez reálneho odohratia (žiadne udalosti v protokole a žiadna návštevnosť). kpi.zapasy = kpi.uzatvorene − kpi.administrativne. Viď docs/metodika.md."
   },
   "kpi": {
-    "sutaze": 5,
-    "skupiny": 5,
-    "zapasy": 112,
-    "uzatvorene": 162,
+    "sutaze": 6,
+    "skupiny": 6,
+    "zapasy": 128,
+    "uzatvorene": 178,
     "administrativne": 50,
-    "druzstva": 39,
-    "goly": 1124,
-    "divaci": 4090,
+    "druzstva": 47,
+    "goly": 1183,
+    "divaci": 4830,
     "zlteKarty": 8,
     "cerveneKarty": 1,
     "kontumovane": 1,
@@ -29,9 +29,26 @@
     "odstupene": 50,
     "odstupeneAdmin": 50,
     "odstupeneOdohrane": 0,
-    "kluby": 13
+    "kluby": 15
   },
   "kategorie": {
+    "U15": {
+      "zapasy": 16,
+      "uzatvorene": 16,
+      "administrativne": 0,
+      "druzstva": 8,
+      "goly": 59,
+      "zlte": 0,
+      "cervene": 0,
+      "divaci": 740,
+      "divaciPokrytych": 16,
+      "sutaze": 1,
+      "skupiny": 1,
+      "kontumovane": 0,
+      "kontumovaneAdmin": 0,
+      "odstupene": 0,
+      "odstupeneAdmin": 0
+    },
     "U13": {
       "zapasy": 15,
       "uzatvorene": 15,
@@ -127,9 +144,9 @@
     },
     "L4": {
       "nazov": "4. liga",
-      "sutaze": 1,
-      "skupiny": 1,
-      "zapasy": 15
+      "sutaze": 2,
+      "skupiny": 2,
+      "zapasy": 31
     }
   },
   "sutazeUroven": [
@@ -167,6 +184,14 @@
     },
     {
       "uroven": "L4",
+      "kat": "U15",
+      "pohlavie": "M",
+      "sutaze": 1,
+      "skupiny": 1,
+      "zapasy": 16
+    },
+    {
+      "uroven": "L4",
       "kat": "U13",
       "pohlavie": "M",
       "sutaze": 1,
@@ -176,14 +201,25 @@
   ],
   "pohlavie": {
     "M": {
-      "sutaze": 5,
-      "zapasy": 112,
-      "druzstva": 39,
-      "goly": 1124,
-      "divaci": 4090,
+      "sutaze": 6,
+      "zapasy": 128,
+      "druzstva": 47,
+      "goly": 1183,
+      "divaci": 4830,
       "zlteKarty": 8,
       "cerveneKarty": 1,
       "kategorie": {
+        "U15": {
+          "sutaze": 1,
+          "skupiny": 1,
+          "zapasy": 16,
+          "druzstva": 8,
+          "goly": 59,
+          "zlte": 0,
+          "cervene": 0,
+          "divaci": 740,
+          "divaciPokrytych": 16
+        },
         "U13": {
           "sutaze": 1,
           "skupiny": 1,
@@ -244,8 +280,9 @@
   },
   "osoby": {
     "hraci": {
-      "unikatni": 580,
+      "unikatni": 650,
       "poKategorii": {
+        "U15": 81,
         "U13": 120,
         "U11": 137,
         "U10": 158,
@@ -253,10 +290,10 @@
         "U08": 87
       },
       "poSkupinach": {
-        "Žiaci": 120,
+        "Žiaci": 190,
         "Prípravky": 464
       },
-      "mladez": 580
+      "mladez": 650
     },
     "treneri": {
       "unikatni": 31,
@@ -276,6 +313,7 @@
     "realizacnyTim": {
       "unikatni": 17,
       "poKategorii": {
+        "U15": 1,
         "U13": 4,
         "U11": 9,
         "U10": 10,
@@ -325,25 +363,26 @@
     }
   },
   "kluby": {
-    "kluby": 13,
-    "sMladezou": 13,
+    "kluby": 15,
+    "sMladezou": 15,
     "lenDospeli": 0,
     "dospeliAMladez": 0,
-    "lenMladez": 13,
+    "lenMladez": 15,
     "neurcene": 0,
     "kategorie": {
+      "U08": 8,
       "U10": 10,
       "U11": 9,
-      "U08": 8,
+      "U15": 8,
       "U09": 7,
       "U13": 5
     },
     "pohlavie": {
-      "M": 13
+      "M": 15
     },
     "urovne": {
       "L2": 13,
-      "L4": 5
+      "L4": 10
     },
     "domaci": 4,
     "poznamka": "Aktívny klub = klub s aspoň jedným reálne odohraným zápasom. Klub sa započíta v každom zväze, v ktorého súťaži hral, preto je súčet po zväzoch vyšší než celoslovenský počet klubov. Mládež = akákoľvek veková úroveň okrem dospelých. Nezapočítavajú sa účastníci neregulárnych súťaží (školské a výberové turnaje) ani súťaží mimo riadenia slovenských zväzov."

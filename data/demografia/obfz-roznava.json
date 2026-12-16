@@ -2,7 +2,7 @@
   "zvaz": "obfz-roznava",
   "sportSector": "futbal",
   "unikatne": false,
-  "generatedAt": "2026-12-09T04:27:03+02:00",
+  "generatedAt": "2026-12-16T04:26:40+02:00",
   "methodologyFlags": {
     "zdroj": "sportnet.users (birthdate, sex); osoby zo sutaze.matches (nominations + managers, len closed:true), roly z etl/config/roly.json",
     "poznamka": "Výhradne agregované počty (GDPR); bez prahu minimálnej veľkosti (O5). Osoba sa počíta raz na rolu a sezónu; tá istá osoba sa môže vyskytovať vo viacerých rolách aj sezónach. Kľúč N = pohlavie nevyplnené."
@@ -4663,8 +4663,8 @@
     },
     "2026/2027": {
       "hraci": {
-        "osoby": 451,
-        "sUdajmi": 451,
+        "osoby": 512,
+        "sUdajmi": 512,
         "bezUdajov": 0,
         "roky": {
           "1969": {
@@ -4797,24 +4797,42 @@
             "M": 21
           },
           "2014": {
+            "F": 1,
             "M": 4
           },
           "2015": {
             "M": 6
           },
           "2016": {
-            "M": 9
+            "F": 4,
+            "M": 32
           },
           "2017": {
-            "M": 6
+            "M": 15
+          },
+          "2018": {
+            "F": 1,
+            "M": 18
+          },
+          "2019": {
+            "M": 2
+          },
+          "2020": {
+            "M": 2
+          },
+          "2021": {
+            "M": 1
           }
         }
       },
       "treneri": {
-        "osoby": 19,
-        "sUdajmi": 19,
+        "osoby": 21,
+        "sUdajmi": 21,
         "bezUdajov": 0,
         "roky": {
+          "1953": {
+            "M": 1
+          },
           "1964": {
             "M": 1
           },
@@ -4822,6 +4840,9 @@
             "M": 1
           },
           "1967": {
+            "M": 1
+          },
+          "1970": {
             "M": 1
           },
           "1974": {

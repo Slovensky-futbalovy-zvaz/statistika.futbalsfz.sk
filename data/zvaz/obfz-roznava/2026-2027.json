@@ -2,7 +2,7 @@
   "zvaz": "obfz-roznava",
   "sezona": "2026/2027",
   "sportSector": "futbal",
-  "generatedAt": "2026-12-09T04:17:28+02:00",
+  "generatedAt": "2026-12-16T04:17:13+02:00",
   "methodologyFlags": {
     "zapasy": "closed:true BEZ administratívnych kontumácií/odstúpení bez zápisu (reálne odohrané); uzatvorene = pôvodná báza všetkých closed:true",
     "divaciPokrytie": 1.0,
@@ -13,14 +13,14 @@
     "administrativnePoznamka": "administratívne ukončené = kontumácia/odstúpené družstvo bez reálneho odohratia (žiadne udalosti v protokole a žiadna návštevnosť). kpi.zapasy = kpi.uzatvorene − kpi.administrativne. Viď docs/metodika.md."
   },
   "kpi": {
-    "sutaze": 3,
-    "skupiny": 3,
-    "zapasy": 102,
-    "uzatvorene": 103,
+    "sutaze": 4,
+    "skupiny": 4,
+    "zapasy": 117,
+    "uzatvorene": 118,
     "administrativne": 1,
-    "druzstva": 21,
-    "goly": 621,
-    "divaci": 7700,
+    "druzstva": 27,
+    "goly": 730,
+    "divaci": 7982,
     "zlteKarty": 250,
     "cerveneKarty": 7,
     "kontumovane": 1,
@@ -29,7 +29,7 @@
     "odstupene": 0,
     "odstupeneAdmin": 0,
     "odstupeneOdohrane": 0,
-    "kluby": 14
+    "kluby": 15
   },
   "kategorie": {
     "ADULTS": {
@@ -82,9 +82,32 @@
       "kontumovaneAdmin": 0,
       "odstupene": 0,
       "odstupeneAdmin": 0
+    },
+    "U11": {
+      "zapasy": 15,
+      "uzatvorene": 15,
+      "administrativne": 0,
+      "druzstva": 6,
+      "goly": 109,
+      "zlte": 0,
+      "cervene": 0,
+      "divaci": 282,
+      "divaciPokrytych": 15,
+      "sutaze": 1,
+      "skupiny": 1,
+      "kontumovane": 0,
+      "kontumovaneAdmin": 0,
+      "odstupene": 0,
+      "odstupeneAdmin": 0
     }
   },
   "urovne": {
+    "L3": {
+      "nazov": "3. liga",
+      "sutaze": 1,
+      "skupiny": 1,
+      "zapasy": 15
+    },
     "L6": {
       "nazov": "6. liga",
       "sutaze": 2,
@@ -99,6 +122,14 @@
     }
   },
   "sutazeUroven": [
+    {
+      "uroven": "L3",
+      "kat": "U11",
+      "pohlavie": "M",
+      "sutaze": 1,
+      "skupiny": 1,
+      "zapasy": 15
+    },
     {
       "uroven": "L6",
       "kat": "U19",
@@ -126,11 +157,11 @@
   ],
   "pohlavie": {
     "M": {
-      "sutaze": 3,
-      "zapasy": 102,
-      "druzstva": 21,
-      "goly": 621,
-      "divaci": 7700,
+      "sutaze": 4,
+      "zapasy": 117,
+      "druzstva": 27,
+      "goly": 730,
+      "divaci": 7982,
       "zlteKarty": 250,
       "cerveneKarty": 7,
       "kategorie": {
@@ -166,52 +197,69 @@
           "cervene": 0,
           "divaci": 186,
           "divaciPokrytych": 9
+        },
+        "U11": {
+          "sutaze": 1,
+          "skupiny": 1,
+          "zapasy": 15,
+          "druzstva": 6,
+          "goly": 109,
+          "zlte": 0,
+          "cervene": 0,
+          "divaci": 282,
+          "divaciPokrytych": 15
         }
       }
     }
   },
   "osoby": {
     "hraci": {
-      "unikatni": 451,
+      "unikatni": 512,
       "poKategorii": {
         "ADULTS": 348,
         "U19": 64,
-        "U15": 51
+        "U15": 51,
+        "U11": 68
       },
       "poSkupinach": {
         "Dospelí": 348,
         "Dorast": 64,
-        "Žiaci": 51
+        "Žiaci": 51,
+        "Prípravky": 68
       },
-      "mladez": 115
+      "mladez": 176
     },
     "treneri": {
-      "unikatni": 19,
+      "unikatni": 21,
       "poKategorii": {
         "ADULTS": 16,
         "U19": 2,
-        "U15": 2
+        "U15": 2,
+        "U11": 6
       },
       "poSkupinach": {
         "Dospelí": 16,
         "Dorast": 2,
-        "Žiaci": 2
+        "Žiaci": 2,
+        "Prípravky": 6
       },
-      "mladez": 4
+      "mladez": 8
     },
     "realizacnyTim": {
-      "unikatni": 47,
+      "unikatni": 51,
       "poKategorii": {
         "ADULTS": 40,
         "U19": 8,
-        "U15": 4
+        "U15": 4,
+        "U11": 9
       },
       "poSkupinach": {
         "Dospelí": 40,
         "Dorast": 8,
-        "Žiaci": 4
+        "Žiaci": 4,
+        "Prípravky": 9
       },
-      "mladez": 12
+      "mladez": 18
     },
     "rozhodcovia": {
       "unikatni": 18,
@@ -253,25 +301,27 @@
     }
   },
   "kluby": {
-    "kluby": 14,
-    "sMladezou": 8,
-    "lenDospeli": 6,
-    "dospeliAMladez": 7,
-    "lenMladez": 1,
+    "kluby": 15,
+    "sMladezou": 11,
+    "lenDospeli": 4,
+    "dospeliAMladez": 9,
+    "lenMladez": 2,
     "neurcene": 0,
     "kategorie": {
       "ADULTS": 13,
+      "U11": 6,
       "U19": 5,
       "U15": 3
     },
     "pohlavie": {
-      "M": 14
+      "M": 15
     },
     "urovne": {
       "L7": 13,
+      "L3": 6,
       "L6": 8
     },
-    "domaci": 12,
+    "domaci": 13,
     "poznamka": "Aktívny klub = klub s aspoň jedným reálne odohraným zápasom. Klub sa započíta v každom zväze, v ktorého súťaži hral, preto je súčet po zväzoch vyšší než celoslovenský počet klubov. Mládež = akákoľvek veková úroveň okrem dospelých. Nezapočítavajú sa účastníci neregulárnych súťaží (školské a výberové turnaje) ani súťaží mimo riadenia slovenských zväzov."
   }
 }

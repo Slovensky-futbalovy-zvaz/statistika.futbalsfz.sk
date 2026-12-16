@@ -1,6 +1,6 @@
 {
  "sezona": "2026/2027",
- "generatedAt": "2026-12-09T04:57:05+02:00",
+ "generatedAt": "2026-12-16T04:56:09+02:00",
  "pocetZvazov": 43,
  "methodologyFlags": {
   "osobyPoznamka": "Súčty unikátnych osôb po zväzoch — osoba pôsobiaca vo viacerých zväzoch sa počíta v každom z nich (dvojité pôsobenie).",
@@ -10,15 +10,15 @@
   "druzstvaPoznamka": "kpi.druzstva a rozpad po kategoriach su UNIKATNE druzstva za SR (etl/druzstva_sr.py) — druzstvo hrajuce sutaze dvoch zvazov je raz. Povodny sucet zvazovych hodnot je v kpi.druzstvaSucetZvazov. Ak druzstvaSucetZvazov chyba, unikatny beh este neprebehol a cislo je sucet."
  },
  "kpi": {
-  "sutaze": 374,
-  "skupiny": 589,
-  "zapasy": 31040,
-  "uzatvorene": 32939,
+  "sutaze": 377,
+  "skupiny": 593,
+  "zapasy": 31155,
+  "uzatvorene": 33054,
   "administrativne": 1899,
-  "druzstva": 5014,
-  "goly": 154160,
-  "divaci": 2484033,
-  "zlteKarty": 44789,
+  "druzstva": 5023,
+  "goly": 154570,
+  "divaci": 2501372,
+  "zlteKarty": 44818,
   "cerveneKarty": 1717,
   "kontumovane": 333,
   "kontumovaneAdmin": 182,
@@ -26,42 +26,42 @@
   "odstupene": 1779,
   "odstupeneAdmin": 1717,
   "odstupeneOdohrane": 62,
-  "druzstvaSucetZvazov": 5594,
-  "kluby": 1367
+  "druzstvaSucetZvazov": 5611,
+  "kluby": 1368
  },
  "kluby": {
-  "kluby": 1367,
-  "sMladezou": 1132,
-  "lenDospeli": 235,
-  "dospeliAMladez": 1006,
-  "lenMladez": 126,
+  "kluby": 1368,
+  "sMladezou": 1134,
+  "lenDospeli": 234,
+  "dospeliAMladez": 1007,
+  "lenMladez": 127,
   "neurcene": 0,
   "kategorie": {
+   "U10": 160,
    "U16": 14,
    "U12": 66,
-   "ADULTS": 1241,
-   "U15": 702,
-   "U19": 573,
-   "U11": 737,
    "U14": 55,
-   "U09": 526,
-   "U10": 160,
-   "U13": 645,
+   "ADULTS": 1241,
    "U17": 172,
-   "U08": 85,
+   "U13": 645,
+   "U15": 702,
+   "U09": 526,
+   "U11": 745,
+   "U19": 573,
+   "U08": 86,
    "U07": 33
   },
   "pohlavie": {
-   "F": 54,
-   "M": 1365
+   "M": 1366,
+   "F": 54
   },
   "urovne": {
-   "POHARE": 507,
-   "L1": 131,
-   "L3": 634,
    "L9": 157,
-   "L2": 495,
-   "L4": 715,
+   "L1": 131,
+   "L3": 639,
+   "POHARE": 519,
+   "L2": 497,
+   "L4": 718,
    "L10P": 40,
    "L5": 338,
    "L6": 316,
@@ -71,22 +71,22 @@
   "poznamka": "Aktívny klub = klub s aspoň jedným reálne odohraným zápasom. Klub sa započíta v každom zväze, v ktorého súťaži hral, preto je súčet po zväzoch vyšší než celoslovenský počet klubov. Mládež = akákoľvek veková úroveň okrem dospelých. Nezapočítavajú sa účastníci neregulárnych súťaží (školské a výberové turnaje) ani súťaží mimo riadenia slovenských zväzov.",
   "vylucene": {
    "neregularneSutaze": 6,
-   "mimoSlovenskychZvazov": 105,
+   "mimoSlovenskychZvazov": 114,
    "subjektov": 44
   }
  },
  "kategorie": {
   "ADULTS": {
-   "sutaze": 112,
-   "skupiny": 120,
-   "zapasy": 8420,
-   "uzatvorene": 8970,
+   "sutaze": 113,
+   "skupiny": 122,
+   "zapasy": 8432,
+   "uzatvorene": 8982,
    "administrativne": 550,
    "druzstva": 1242,
-   "goly": 37391,
-   "zlte": 29241,
+   "goly": 37474,
+   "zlte": 29270,
    "cervene": 1052,
-   "divaci": 1478204,
+   "divaci": 1491461,
    "druzstvaSucetZvazov": 1554
   },
   "U19": {
@@ -129,17 +129,17 @@
    "druzstvaSucetZvazov": 14
   },
   "U15": {
-   "sutaze": 60,
-   "skupiny": 76,
-   "zapasy": 4470,
-   "uzatvorene": 4745,
+   "sutaze": 61,
+   "skupiny": 77,
+   "zapasy": 4486,
+   "uzatvorene": 4761,
    "administrativne": 275,
    "druzstva": 702,
-   "goly": 28735,
+   "goly": 28794,
    "zlte": 3436,
    "cervene": 178,
-   "divaci": 168347,
-   "druzstvaSucetZvazov": 760
+   "divaci": 169087,
+   "druzstvaSucetZvazov": 768
   },
   "U14": {
    "sutaze": 3,
@@ -181,56 +181,56 @@
    "druzstvaSucetZvazov": 67
   },
   "U11": {
-   "sutaze": 45,
-   "skupiny": 104,
-   "zapasy": 3950,
-   "uzatvorene": 4288,
+   "sutaze": 46,
+   "skupiny": 105,
+   "zapasy": 3998,
+   "uzatvorene": 4336,
    "administrativne": 338,
-   "druzstva": 737,
-   "goly": 17237,
+   "druzstva": 745,
+   "goly": 17419,
    "zlte": 43,
    "cervene": 1,
-   "divaci": 172104,
-   "druzstvaSucetZvazov": 791
+   "divaci": 173486,
+   "druzstvaSucetZvazov": 799
   },
   "U10": {
    "sutaze": 8,
    "skupiny": 21,
-   "zapasy": 769,
-   "uzatvorene": 808,
+   "zapasy": 775,
+   "uzatvorene": 814,
    "administrativne": 39,
    "druzstva": 160,
-   "goly": 878,
+   "goly": 928,
    "zlte": 0,
    "cervene": 0,
-   "divaci": 37513,
+   "divaci": 37723,
    "druzstvaSucetZvazov": 166
   },
   "U09": {
    "sutaze": 33,
    "skupiny": 85,
-   "zapasy": 3019,
-   "uzatvorene": 3146,
+   "zapasy": 3036,
+   "uzatvorene": 3163,
    "administrativne": 127,
    "druzstva": 526,
-   "goly": 7840,
+   "goly": 7876,
    "zlte": 6,
    "cervene": 1,
-   "divaci": 195184,
+   "divaci": 195904,
    "druzstvaSucetZvazov": 570
   },
   "U08": {
    "sutaze": 6,
    "skupiny": 21,
-   "zapasy": 591,
-   "uzatvorene": 594,
+   "zapasy": 607,
+   "uzatvorene": 610,
    "administrativne": 3,
-   "druzstva": 85,
+   "druzstva": 86,
    "goly": 729,
    "zlte": 0,
    "cervene": 1,
-   "divaci": 22207,
-   "druzstvaSucetZvazov": 85
+   "divaci": 23237,
+   "druzstvaSucetZvazov": 86
   },
   "U07": {
    "sutaze": 3,
@@ -251,25 +251,25 @@
    "nazov": "1. liga",
    "sutaze": 21,
    "skupiny": 58,
-   "zapasy": 3616
+   "zapasy": 3640
   },
   "L2": {
    "nazov": "2. liga",
    "sutaze": 51,
    "skupiny": 127,
-   "zapasy": 4816
+   "zapasy": 4836
   },
   "L3": {
    "nazov": "3. liga",
-   "sutaze": 69,
-   "skupiny": 122,
-   "zapasy": 7521
+   "sutaze": 70,
+   "skupiny": 123,
+   "zapasy": 7552
   },
   "L4": {
    "nazov": "4. liga",
-   "sutaze": 77,
-   "skupiny": 106,
-   "zapasy": 5313
+   "sutaze": 78,
+   "skupiny": 107,
+   "zapasy": 5329
   },
   "L5": {
    "nazov": "5. liga",
@@ -281,7 +281,7 @@
    "nazov": "6. liga",
    "sutaze": 27,
    "skupiny": 31,
-   "zapasy": 1873
+   "zapasy": 1879
   },
   "L7": {
    "nazov": "7. liga",
@@ -305,13 +305,13 @@
    "nazov": "10. liga a nižšie",
    "sutaze": 2,
    "skupiny": 4,
-   "zapasy": 215
+   "zapasy": 221
   },
   "POHARE": {
    "nazov": "Poháre a turnaje",
-   "sutaze": 12,
-   "skupiny": 13,
-   "zapasy": 567
+   "sutaze": 13,
+   "skupiny": 15,
+   "zapasy": 579
   },
   "NEURCENE": {
    "nazov": "Neurčená úroveň",
@@ -327,7 +327,7 @@
    "pohlavie": "M",
    "sutaze": 1,
    "skupiny": 1,
-   "zapasy": 102
+   "zapasy": 108
   },
   {
    "uroven": "L1",
@@ -431,7 +431,7 @@
    "pohlavie": "M",
    "sutaze": 3,
    "skupiny": 14,
-   "zapasy": 671
+   "zapasy": 678
   },
   {
    "uroven": "L1",
@@ -447,7 +447,7 @@
    "pohlavie": "M",
    "sutaze": 2,
    "skupiny": 11,
-   "zapasy": 481
+   "zapasy": 492
   },
   {
    "uroven": "L2",
@@ -535,7 +535,7 @@
    "pohlavie": "M",
    "sutaze": 18,
    "skupiny": 52,
-   "zapasy": 1430
+   "zapasy": 1450
   },
   {
    "uroven": "L2",
@@ -629,9 +629,9 @@
    "uroven": "L3",
    "kat": "U11",
    "pohlavie": "M",
-   "sutaze": 21,
-   "skupiny": 35,
-   "zapasy": 1813
+   "sutaze": 22,
+   "skupiny": 36,
+   "zapasy": 1828
   },
   {
    "uroven": "L3",
@@ -647,7 +647,7 @@
    "pohlavie": "M",
    "sutaze": 2,
    "skupiny": 17,
-   "zapasy": 424
+   "zapasy": 440
   },
   {
    "uroven": "L3",
@@ -685,9 +685,9 @@
    "uroven": "L4",
    "kat": "U15",
    "pohlavie": "M",
-   "sutaze": 33,
-   "skupiny": 39,
-   "zapasy": 1946
+   "sutaze": 34,
+   "skupiny": 40,
+   "zapasy": 1962
   },
   {
    "uroven": "L4",
@@ -791,7 +791,7 @@
    "pohlavie": "M",
    "sutaze": 1,
    "skupiny": 2,
-   "zapasy": 21
+   "zapasy": 27
   },
   {
    "uroven": "L7",
@@ -855,15 +855,15 @@
    "pohlavie": "M",
    "sutaze": 1,
    "skupiny": 1,
-   "zapasy": 6
+   "zapasy": 12
   },
   {
    "uroven": "POHARE",
    "kat": "ADULTS",
    "pohlavie": "M",
-   "sutaze": 10,
-   "skupiny": 10,
-   "zapasy": 505
+   "sutaze": 11,
+   "skupiny": 12,
+   "zapasy": 511
   },
   {
    "uroven": "POHARE",
@@ -871,7 +871,7 @@
    "pohlavie": "M",
    "sutaze": 1,
    "skupiny": 2,
-   "zapasy": 12
+   "zapasy": 18
   },
   {
    "uroven": "POHARE",
@@ -891,20 +891,20 @@
   }
  ],
  "sutazePohlavie": {
-  "M": 359,
+  "M": 362,
   "F": 15
  },
  "sutazePodlaRiadiacehoZvazu": {
   "SFZ": {
    "sutaze": 25,
    "skupiny": 56,
-   "zapasy": 4545,
+   "zapasy": 4551,
    "pocetZvazov": 1,
    "kategorie": {
     "ADULTS": {
      "sutaze": 8,
      "skupiny": 10,
-     "zapasy": 968
+     "zapasy": 974
     },
     "U19": {
      "sutaze": 4,
@@ -961,7 +961,7 @@
   "RFZ": {
    "sutaze": 79,
    "skupiny": 149,
-   "zapasy": 9384,
+   "zapasy": 9400,
    "pocetZvazov": 4,
    "kategorie": {
     "ADULTS": {
@@ -1007,25 +1007,25 @@
     "U08": {
      "sutaze": 1,
      "skupiny": 14,
-     "zapasy": 352
+     "zapasy": 368
     }
    }
   },
   "ObFZ": {
-   "sutaze": 270,
-   "skupiny": 384,
-   "zapasy": 17111,
+   "sutaze": 273,
+   "skupiny": 388,
+   "zapasy": 17204,
    "pocetZvazov": 38,
    "kategorie": {
     "ADULTS": {
-     "sutaze": 81,
-     "skupiny": 83,
-     "zapasy": 4945
+     "sutaze": 82,
+     "skupiny": 85,
+     "zapasy": 4951
     },
     "U15": {
-     "sutaze": 44,
-     "skupiny": 54,
-     "zapasy": 2612
+     "sutaze": 45,
+     "skupiny": 55,
+     "zapasy": 2628
     },
     "U14": {
      "sutaze": 1,
@@ -1043,9 +1043,9 @@
      "zapasy": 110
     },
     "U11": {
-     "sutaze": 38,
-     "skupiny": 86,
-     "zapasy": 3136
+     "sutaze": 39,
+     "skupiny": 87,
+     "zapasy": 3184
     },
     "U19": {
      "sutaze": 27,
@@ -1060,7 +1060,7 @@
     "U09": {
      "sutaze": 30,
      "skupiny": 58,
-     "zapasy": 2081
+     "zapasy": 2098
     },
     "U08": {
      "sutaze": 5,
@@ -1075,29 +1075,29 @@
     "U10": {
      "sutaze": 4,
      "skupiny": 7,
-     "zapasy": 125
+     "zapasy": 131
     }
    }
   }
  },
  "osobyKat": {
   "hraci": {
-   "ADULTS": 36852,
+   "ADULTS": 36868,
    "U19": 13035,
    "U17": 4162,
    "U16": 349,
-   "U15": 16597,
+   "U15": 16678,
    "U14": 1429,
    "U13": 14137,
    "U12": 1648,
-   "U11": 12411,
-   "U10": 2746,
-   "U09": 7977,
-   "U08": 1049,
+   "U11": 12561,
+   "U10": 2748,
+   "U09": 7980,
+   "U08": 1063,
    "U07": 332
   },
   "treneri": {
-   "ADULTS": 2082,
+   "ADULTS": 2083,
    "U19": 858,
    "U17": 389,
    "U16": 50,
@@ -1105,29 +1105,29 @@
    "U14": 154,
    "U13": 813,
    "U12": 135,
-   "U11": 761,
+   "U11": 768,
    "U10": 259,
    "U09": 551,
    "U08": 87,
    "U07": 17
   },
   "realizacnyTim": {
-   "ADULTS": 4927,
+   "ADULTS": 4928,
    "U19": 1481,
    "U17": 454,
    "U16": 40,
-   "U15": 1670,
+   "U15": 1671,
    "U14": 123,
    "U13": 1398,
    "U12": 112,
-   "U11": 1089,
+   "U11": 1101,
    "U10": 171,
    "U09": 727,
    "U08": 81,
    "U07": 37
   },
   "rozhodcovia": {
-   "ADULTS": 2489,
+   "ADULTS": 2490,
    "U19": 1810,
    "U17": 988,
    "U16": 164,
@@ -1137,7 +1137,7 @@
    "U12": 42,
    "U11": 263,
    "U09": 127,
-   "U10": 15,
+   "U10": 17,
    "U08": 18
   },
   "delegati": {
@@ -1145,7 +1145,7 @@
    "U19": 264
   },
   "personal": {
-   "ADULTS": 5145,
+   "ADULTS": 5147,
    "U19": 1643,
    "U17": 490,
    "U16": 46,
@@ -1153,62 +1153,62 @@
    "U14": 144,
    "U13": 1490,
    "U12": 72,
-   "U11": 1038,
-   "U10": 117,
-   "U09": 700,
+   "U11": 1040,
+   "U10": 120,
+   "U09": 702,
    "U08": 59,
    "U07": 23
   }
  },
  "osoby": {
-  "hraci": 105141,
-  "treneri": 5018,
-  "rozhodcovia": 3130,
+  "hraci": 105381,
+  "treneri": 5022,
+  "rozhodcovia": 3131,
   "delegati": 585,
-  "personal": 8567,
-  "spolu": 122441
+  "personal": 8571,
+  "spolu": 122690
  },
  "odvetvia": {
   "futsal": {
    "kpi": {
     "sutaze": 5,
     "skupiny": 8,
-    "zapasy": 99,
-    "uzatvorene": 99,
-    "administrativne": 0,
-    "druzstva": 35,
-    "goly": 602,
-    "divaci": 9677,
-    "zlteKarty": 165,
+    "zapasy": 105,
+    "uzatvorene": 111,
+    "administrativne": 6,
+    "druzstva": 37,
+    "goly": 643,
+    "divaci": 10423,
+    "zlteKarty": 177,
     "cerveneKarty": 9,
-    "kontumovane": 0,
-    "kontumovaneAdmin": 0,
+    "kontumovane": 6,
+    "kontumovaneAdmin": 6,
     "kontumovaneOdohrane": 0,
     "odstupene": 0,
     "odstupeneAdmin": 0,
     "odstupeneOdohrane": 0,
-    "kluby": 19
+    "kluby": 21
    },
    "osoby": {
-    "hraci": 371,
-    "treneri": 16,
+    "hraci": 394,
+    "treneri": 17,
     "rozhodcovia": 19,
     "delegati": 8,
-    "personal": 43,
-    "spolu": 457
+    "personal": 45,
+    "spolu": 483
    },
    "kategorie": {
     "ADULTS": {
      "sutaze": 2,
      "skupiny": 3,
-     "zapasy": 61,
-     "uzatvorene": 61,
+     "zapasy": 64,
+     "uzatvorene": 64,
      "administrativne": 0,
      "druzstva": 17,
-     "goly": 352,
-     "zlte": 119,
+     "goly": 369,
+     "zlte": 130,
      "cervene": 5,
-     "divaci": 8227
+     "divaci": 8877
     },
     "U20": {
      "sutaze": 1,
@@ -1225,14 +1225,14 @@
     "U17": {
      "sutaze": 1,
      "skupiny": 2,
-     "zapasy": 6,
-     "uzatvorene": 6,
-     "administrativne": 0,
-     "druzstva": 6,
-     "goly": 43,
-     "zlte": 6,
+     "zapasy": 9,
+     "uzatvorene": 15,
+     "administrativne": 6,
+     "druzstva": 8,
+     "goly": 67,
+     "zlte": 7,
      "cervene": 0,
-     "divaci": 170
+     "divaci": 266
     },
     "U15": {
      "sutaze": 1,
@@ -1252,7 +1252,7 @@
      "nazov": "1. liga",
      "sutaze": 4,
      "skupiny": 6,
-     "zapasy": 79
+     "zapasy": 85
     },
     "POHARE": {
      "nazov": "Poháre a turnaje",
@@ -1268,7 +1268,7 @@
      "pohlavie": "M",
      "sutaze": 1,
      "skupiny": 1,
-     "zapasy": 41
+     "zapasy": 44
     },
     {
      "uroven": "L1",
@@ -1284,7 +1284,7 @@
      "pohlavie": "M",
      "sutaze": 1,
      "skupiny": 2,
-     "zapasy": 6
+     "zapasy": 9
     },
     {
      "uroven": "L1",
@@ -1307,23 +1307,23 @@
     "M": 5
    },
    "kluby": {
-    "kluby": 19,
-    "sMladezou": 9,
+    "kluby": 21,
+    "sMladezou": 11,
     "lenDospeli": 10,
     "dospeliAMladez": 7,
-    "lenMladez": 2,
+    "lenMladez": 4,
     "neurcene": 0,
     "kategorie": {
-     "U20": 9,
-     "U17": 6,
      "ADULTS": 17,
+     "U17": 8,
+     "U20": 9,
      "U15": 3
     },
     "pohlavie": {
-     "M": 19
+     "M": 21
     },
     "urovne": {
-     "L1": 10,
+     "L1": 12,
      "POHARE": 9
     },
     "poznamka": "Aktívny klub = klub s aspoň jedným reálne odohraným zápasom. Klub sa započíta v každom zväze, v ktorého súťaži hral, preto je súčet po zväzoch vyšší než celoslovenský počet klubov. Mládež = akákoľvek veková úroveň okrem dospelých. Nezapočítavajú sa účastníci neregulárnych súťaží (školské a výberové turnaje) ani súťaží mimo riadenia slovenských zväzov.",
@@ -1347,12 +1347,12 @@
       "children": [
        {
         "name": "SFZ — vlastné súťaže",
-        "value": 4545,
+        "value": 4551,
         "sutaze": 25,
         "skupiny": 56,
         "kluby": 53,
         "pohlavie": {
-         "M": 4144,
+         "M": 4150,
          "F": 401
         },
         "sutazePohlavie": {
@@ -1368,12 +1368,12 @@
         "children": [
          {
           "name": "Bratislavský futbalový zväz — vlastné súťaže",
-          "value": 2031,
+          "value": 2047,
           "sutaze": 18,
           "skupiny": 52,
           "kluby": 52,
           "pohlavie": {
-           "M": 1994,
+           "M": 2010,
            "F": 37
           },
           "sutazePohlavie": {
@@ -1385,12 +1385,12 @@
          },
          {
           "name": "ObFZ Bratislava-mesto",
-          "value": 776,
+          "value": 782,
           "sutaze": 8,
           "skupiny": 11,
           "kluby": 15,
           "pohlavie": {
-           "M": 776
+           "M": 782
           },
           "sutazePohlavie": {
            "M": 8
@@ -1639,12 +1639,12 @@
          },
          {
           "name": "ObFZ Žilina",
-          "value": 709,
+          "value": 729,
           "sutaze": 10,
           "skupiny": 26,
           "kluby": 43,
           "pohlavie": {
-           "M": 709
+           "M": 729
           },
           "sutazePohlavie": {
            "M": 10
@@ -1654,12 +1654,12 @@
          },
          {
           "name": "ObFZ Kysúc",
-          "value": 350,
+          "value": 368,
           "sutaze": 7,
           "skupiny": 11,
           "kluby": 17,
           "pohlavie": {
-           "M": 350
+           "M": 368
           },
           "sutazePohlavie": {
            "M": 7
@@ -1813,7 +1813,7 @@
           "value": 2173,
           "sutaze": 27,
           "skupiny": 29,
-          "kluby": 75,
+          "kluby": 74,
           "pohlavie": {
            "M": 2141,
            "F": 32
@@ -1842,15 +1842,15 @@
          },
          {
           "name": "Mestský FZ Košice",
-          "value": 112,
-          "sutaze": 5,
-          "skupiny": 5,
+          "value": 128,
+          "sutaze": 6,
+          "skupiny": 6,
           "kluby": 4,
           "pohlavie": {
-           "M": 112
+           "M": 128
           },
           "sutazePohlavie": {
-           "M": 5
+           "M": 6
           },
           "skupinyPohlavie": {},
           "id": "mfz-kosice"
@@ -1902,12 +1902,12 @@
          },
          {
           "name": "ObFZ Stará Ľubovňa",
-          "value": 163,
+          "value": 175,
           "sutaze": 7,
           "skupiny": 10,
-          "kluby": 7,
+          "kluby": 8,
           "pohlavie": {
-           "M": 163
+           "M": 175
           },
           "sutazePohlavie": {
            "M": 7
@@ -1977,15 +1977,15 @@
          },
          {
           "name": "ObFZ Michalovce",
-          "value": 378,
-          "sutaze": 12,
-          "skupiny": 12,
+          "value": 384,
+          "sutaze": 13,
+          "skupiny": 14,
           "kluby": 30,
           "pohlavie": {
-           "M": 378
+           "M": 384
           },
           "sutazePohlavie": {
-           "M": 12
+           "M": 13
           },
           "skupinyPohlavie": {},
           "id": "obfz-michalovce"
@@ -2007,15 +2007,15 @@
          },
          {
           "name": "ObFZ Rožňava",
-          "value": 102,
-          "sutaze": 3,
-          "skupiny": 3,
-          "kluby": 12,
+          "value": 117,
+          "sutaze": 4,
+          "skupiny": 4,
+          "kluby": 13,
           "pohlavie": {
-           "M": 102
+           "M": 117
           },
           "sutazePohlavie": {
-           "M": 3
+           "M": 4
           },
           "skupinyPohlavie": {},
           "id": "obfz-roznava"
@@ -2031,12 +2031,12 @@
     "children": [
      {
       "name": "Slovenský futsal",
-      "value": 99,
+      "value": 105,
       "sutaze": 5,
       "skupiny": 8,
-      "kluby": 19,
+      "kluby": 21,
       "pohlavie": {
-       "M": 99
+       "M": 105
       },
       "sutazePohlavie": {
        "M": 5
@@ -2290,7 +2290,7 @@
          },
          {
           "name": "U08",
-          "value": 653
+          "value": 667
          }
         ]
        },
@@ -2425,15 +2425,15 @@
         "children": [
          {
           "name": "ADULTS",
-          "value": 20869
+          "value": 20885
          },
          {
           "name": "U15",
-          "value": 10154
+          "value": 10235
          },
          {
           "name": "U11",
-          "value": 9452
+          "value": 9602
          },
          {
           "name": "U13",
@@ -2441,7 +2441,7 @@
          },
          {
           "name": "U09",
-          "value": 5430
+          "value": 5433
          },
          {
           "name": "U19",
@@ -2449,7 +2449,7 @@
          },
          {
           "name": "U10",
-          "value": 451
+          "value": 453
          },
          {
           "name": "U08",
@@ -2478,11 +2478,11 @@
         "children": [
          {
           "name": "ADULTS",
-          "value": 769
+          "value": 770
          },
          {
           "name": "U11",
-          "value": 497
+          "value": 504
          },
          {
           "name": "U15",
@@ -2531,7 +2531,7 @@
         "children": [
          {
           "name": "ADULTS",
-          "value": 1359
+          "value": 1360
          },
          {
           "name": "U15",
@@ -2571,7 +2571,7 @@
          },
          {
           "name": "U10",
-          "value": 15
+          "value": 17
          }
         ]
        },
@@ -2593,7 +2593,7 @@
         "children": [
          {
           "name": "ADULTS",
-          "value": 2626
+          "value": 2628
          },
          {
           "name": "U15",
@@ -2601,7 +2601,7 @@
          },
          {
           "name": "U11",
-          "value": 937
+          "value": 939
          },
          {
           "name": "U13",
@@ -2609,7 +2609,7 @@
          },
          {
           "name": "U09",
-          "value": 616
+          "value": 618
          },
          {
           "name": "U19",
@@ -2621,7 +2621,7 @@
          },
          {
           "name": "U10",
-          "value": 36
+          "value": 39
          },
          {
           "name": "U12",
@@ -2657,7 +2657,7 @@
         "children": [
          {
           "name": "ADULTS",
-          "value": 164
+          "value": 167
          },
          {
           "name": "U20",
@@ -2665,7 +2665,7 @@
          },
          {
           "name": "U17",
-          "value": 67
+          "value": 88
          },
          {
           "name": "U15",
@@ -2686,7 +2686,7 @@
          },
          {
           "name": "U17",
-          "value": 3
+          "value": 4
          },
          {
           "name": "U15",
@@ -2707,7 +2707,7 @@
          },
          {
           "name": "U17",
-          "value": 3
+          "value": 5
          },
          {
           "name": "U15",
@@ -2733,7 +2733,7 @@
         "children": [
          {
           "name": "ADULTS",
-          "value": 33
+          "value": 35
          },
          {
           "name": "U20",
@@ -2741,7 +2741,7 @@
          },
          {
           "name": "U17",
-          "value": 2
+          "value": 3
          },
          {
           "name": "U15",

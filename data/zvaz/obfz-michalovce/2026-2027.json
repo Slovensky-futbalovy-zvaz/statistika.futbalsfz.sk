@@ -2,7 +2,7 @@
   "zvaz": "obfz-michalovce",
   "sezona": "2026/2027",
   "sportSector": "futbal",
-  "generatedAt": "2026-12-09T04:17:22+02:00",
+  "generatedAt": "2026-12-16T04:17:07+02:00",
   "methodologyFlags": {
     "zapasy": "closed:true BEZ administratívnych kontumácií/odstúpení bez zápisu (reálne odohrané); uzatvorene = pôvodná báza všetkých closed:true",
     "divaciPokrytie": 1.0,
@@ -13,15 +13,15 @@
     "administrativnePoznamka": "administratívne ukončené = kontumácia/odstúpené družstvo bez reálneho odohratia (žiadne udalosti v protokole a žiadna návštevnosť). kpi.zapasy = kpi.uzatvorene − kpi.administrativne. Viď docs/metodika.md."
   },
   "kpi": {
-    "sutaze": 12,
-    "skupiny": 12,
-    "zapasy": 378,
-    "uzatvorene": 382,
+    "sutaze": 13,
+    "skupiny": 14,
+    "zapasy": 384,
+    "uzatvorene": 388,
     "administrativne": 4,
     "druzstva": 70,
-    "goly": 1924,
-    "divaci": 14243,
-    "zlteKarty": 319,
+    "goly": 1988,
+    "divaci": 14363,
+    "zlteKarty": 322,
     "cerveneKarty": 23,
     "kontumovane": 11,
     "kontumovaneAdmin": 4,
@@ -33,17 +33,17 @@
   },
   "kategorie": {
     "ADULTS": {
-      "zapasy": 88,
-      "uzatvorene": 88,
+      "zapasy": 94,
+      "uzatvorene": 94,
       "administrativne": 0,
       "druzstva": 16,
-      "goly": 344,
-      "zlte": 224,
+      "goly": 408,
+      "zlte": 227,
       "cervene": 17,
-      "divaci": 4880,
-      "divaciPokrytych": 88,
-      "sutaze": 2,
-      "skupiny": 2,
+      "divaci": 5000,
+      "divaciPokrytych": 94,
+      "sutaze": 3,
+      "skupiny": 4,
       "kontumovane": 3,
       "kontumovaneAdmin": 0,
       "odstupene": 0,
@@ -165,6 +165,12 @@
       "sutaze": 2,
       "skupiny": 2,
       "zapasy": 39
+    },
+    "POHARE": {
+      "nazov": "Poháre a turnaje",
+      "sutaze": 1,
+      "skupiny": 2,
+      "zapasy": 6
     }
   },
   "sutazeUroven": [
@@ -215,28 +221,36 @@
       "sutaze": 2,
       "skupiny": 2,
       "zapasy": 39
+    },
+    {
+      "uroven": "POHARE",
+      "kat": "ADULTS",
+      "pohlavie": "M",
+      "sutaze": 1,
+      "skupiny": 2,
+      "zapasy": 6
     }
   ],
   "pohlavie": {
     "M": {
-      "sutaze": 12,
-      "zapasy": 378,
+      "sutaze": 13,
+      "zapasy": 384,
       "druzstva": 70,
-      "goly": 1924,
-      "divaci": 14243,
-      "zlteKarty": 319,
+      "goly": 1988,
+      "divaci": 14363,
+      "zlteKarty": 322,
       "cerveneKarty": 23,
       "kategorie": {
         "ADULTS": {
-          "sutaze": 2,
-          "skupiny": 2,
-          "zapasy": 88,
+          "sutaze": 3,
+          "skupiny": 4,
+          "zapasy": 94,
           "druzstva": 16,
-          "goly": 344,
-          "zlte": 224,
+          "goly": 408,
+          "zlte": 227,
           "cervene": 17,
-          "divaci": 4880,
-          "divaciPokrytych": 88
+          "divaci": 5000,
+          "divaciPokrytych": 94
         },
         "U19": {
           "sutaze": 1,
@@ -298,9 +312,9 @@
   },
   "osoby": {
     "hraci": {
-      "unikatni": 1172,
+      "unikatni": 1187,
       "poKategorii": {
-        "ADULTS": 409,
+        "ADULTS": 425,
         "U19": 74,
         "U15": 245,
         "U13": 176,
@@ -308,7 +322,7 @@
         "U09": 116
       },
       "poSkupinach": {
-        "Dospelí": 409,
+        "Dospelí": 425,
         "Dorast": 74,
         "Žiaci": 396,
         "Prípravky": 348
@@ -316,9 +330,9 @@
       "mladez": 769
     },
     "treneri": {
-      "unikatni": 21,
+      "unikatni": 22,
       "poKategorii": {
-        "ADULTS": 6,
+        "ADULTS": 7,
         "U19": 1,
         "U15": 6,
         "U13": 8,
@@ -326,7 +340,7 @@
         "U09": 4
       },
       "poSkupinach": {
-        "Dospelí": 6,
+        "Dospelí": 7,
         "Dorast": 1,
         "Žiaci": 12,
         "Prípravky": 12
@@ -334,9 +348,9 @@
       "mladez": 20
     },
     "realizacnyTim": {
-      "unikatni": 114,
+      "unikatni": 115,
       "poKategorii": {
-        "ADULTS": 60,
+        "ADULTS": 61,
         "U19": 8,
         "U15": 28,
         "U13": 22,
@@ -344,7 +358,7 @@
         "U09": 16
       },
       "poSkupinach": {
-        "Dospelí": 60,
+        "Dospelí": 61,
         "Dorast": 8,
         "Žiaci": 48,
         "Prípravky": 49
@@ -352,9 +366,9 @@
       "mladez": 78
     },
     "rozhodcovia": {
-      "unikatni": 19,
+      "unikatni": 20,
       "poKategorii": {
-        "ADULTS": 17,
+        "ADULTS": 18,
         "U19": 8,
         "U15": 15,
         "U13": 10,
@@ -362,7 +376,7 @@
         "U09": 6
       },
       "poSkupinach": {
-        "Dospelí": 17,
+        "Dospelí": 18,
         "Dorast": 8,
         "Žiaci": 16,
         "Prípravky": 11
@@ -380,9 +394,9 @@
       "mladez": 0
     },
     "personal": {
-      "unikatni": 138,
+      "unikatni": 139,
       "poKategorii": {
-        "ADULTS": 70,
+        "ADULTS": 72,
         "U19": 8,
         "U15": 37,
         "U13": 28,
@@ -390,7 +404,7 @@
         "U09": 7
       },
       "poSkupinach": {
-        "Dospelí": 70,
+        "Dospelí": 72,
         "Dorast": 8,
         "Žiaci": 63,
         "Prípravky": 27
@@ -417,10 +431,11 @@
       "M": 34
     },
     "urovne": {
-      "L4": 21,
-      "L3": 20,
       "L9": 8,
+      "L3": 20,
+      "L4": 21,
       "L5": 4,
+      "POHARE": 12,
       "L7": 16
     },
     "domaci": 30,
