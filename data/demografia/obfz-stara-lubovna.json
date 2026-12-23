@@ -2,7 +2,7 @@
   "zvaz": "obfz-stara-lubovna",
   "sportSector": "futbal",
   "unikatne": false,
-  "generatedAt": "2026-12-16T04:25:53+02:00",
+  "generatedAt": "2026-12-23T04:27:04+02:00",
   "methodologyFlags": {
     "zdroj": "sportnet.users (birthdate, sex); osoby zo sutaze.matches (nominations + managers, len closed:true), roly z etl/config/roly.json",
     "poznamka": "Výhradne agregované počty (GDPR); bez prahu minimálnej veľkosti (O5). Osoba sa počíta raz na rolu a sezónu; tá istá osoba sa môže vyskytovať vo viacerých rolách aj sezónach. Kľúč N = pohlavie nevyplnené."
@@ -4201,8 +4201,8 @@
         }
       },
       "personal": {
-        "osoby": 35,
-        "sUdajmi": 35,
+        "osoby": 36,
+        "sUdajmi": 36,
         "bezUdajov": 0,
         "roky": {
           "1949": {
@@ -4221,6 +4221,9 @@
             "M": 3
           },
           "1965": {
+            "M": 1
+          },
+          "1968": {
             "M": 1
           },
           "1973": {
